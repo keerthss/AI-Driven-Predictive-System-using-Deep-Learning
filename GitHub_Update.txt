@@ -1,0 +1,10 @@
+AI-Driven Predictive System using Deep Learning
+
+GitHub Operations:
+1. Repository Cloning
+2. Branch Creation
+3. Making Changes
+4. Committing Changes
+5. Pushing Changes
+6. Pull Requests
+7. Merging and Synchronization
